@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drive Grafos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h2>Drive <span class="sub-logo">Grafos</span></h2>
+        </div>
+        
+        <datalist id="listaCapitais"></datalist>
+
+        <div class="trip-inputs">
+            <div class="route-line-indicator">
+                <div class="circle-dot"></div>
+                <div class="line"></div>
+                <div class="square-dot"></div>
+            </div>
+
+            <div class="input-fields">
+                <div class="form-group-route">
+                    <input type="text" id="origem" list="listaCapitais" placeholder="De onde vamos partir?">
+                </div>
+                <div class="form-group-route">
+                    <input type="text" id="destino" list="listaCapitais" placeholder="Para onde vamos?">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Preço do Combustível (R$):</label>
+            <input type="number" id="preco" step="0.01" value="5.50">
+        </div>
+
+        <div class="form-group">
+            <label>Autonomia do Veículo (Km/L):</label>
+            <input type="number" id="autonomia" step="0.1" value="10">
+        </div>
+
+        <button onclick="calcularRota()">Confirmar Rota</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
